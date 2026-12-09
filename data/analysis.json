@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-09T03:31:15.387158+00:00",
+  "generated_at": "2026-12-09T04:33:17.450510+00:00",
   "had_error": true,
   "coins": [
     {
       "id": "bitcoin",
-      "current_price": 46852,
-      "change_24h": -0.06733335447236,
+      "current_price": 47342,
+      "change_24h": 0.4220872338819464,
       "decision": "hold",
-      "score": -0.1,
-      "score_percent": 50.0,
+      "score": 12.9,
+      "score_percent": 56.5,
       "reasons": [
-        "رژیم بازار «پرنوسان» تشخیص داده شد؛ وزن فاکتورهای باندمحور کاهش و وزن فاکتورهای تاییدی (حجم، هم‌سویی با BTC، اخبار) افزایش یافت.",
-        "RSI در محدوده اشباع فروش قرار دارد (21.8).",
+        "رژیم بازار «تغییر روند» تشخیص داده شد؛ وزن فاکتورهای تاخیری روندی به‌شدت کاهش یافت (پرریسک‌ترین حالت).",
+        "RSI در محدوده اشباع فروش قرار دارد (22.4).",
         "MACD منفی و در جهت تضعیف است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "حجم معاملات بالا است.",
@@ -19,7 +19,7 @@
         "وضعیت حجم تجمعی (OBV): تاییدکننده صعود.",
         "قیمت نزدیک سطح حمایت ۳۰ روز اخیر است.",
         "احساسات اخبار ۲۴ ساعت اخیر منفی بوده است.",
-        "توافق بین شاخص‌ها: 50٪."
+        "توافق بین شاخص‌ها: 64٪."
       ],
       "factors": {
         "rsi": 2.0,
@@ -31,60 +31,60 @@
         "obv_trend": 1.2,
         "ema_cross": 0.0,
         "support_resistance": 0.8,
-        "news_sentiment": -0.434,
+        "news_sentiment": -0.418,
         "btc_alignment": 0.0
       },
       "disclaimer": "این تحلیل صرفاً بر اساس داده‌های بازار و شاخص‌های تکنیکال تولید شده و هیچ تضمینی برای سود یا پیش‌بینی قطعی قیمت نیست. تصمیم نهایی همیشه با شماست.",
-      "agreement_ratio": 0.5,
+      "agreement_ratio": 0.64,
       "trend_gate_triggered": false,
       "risk_profile": "balanced",
       "market_regime": {
-        "regime": "volatile",
-        "label_fa": "بازار پرنوسان (احتیاط بیشتر توصیه می‌شود)",
-        "volatility_pct": 5.28,
+        "regime": "trend_change",
+        "label_fa": "تغییر روند (احتمال برگشت اخیر)",
+        "volatility_pct": 5.3,
         "volatility_regime": "high",
-        "trend_diff_pct": -14.08,
+        "trend_diff_pct": -14.03,
         "trend_strength": 100.0,
-        "trend_change_detected": false,
-        "recent_momentum_pct": 1.0
+        "trend_change_detected": true,
+        "recent_momentum_pct": 2.04
       },
       "news_sentiment": {
         "coin": "bitcoin",
-        "score": -0.217,
+        "score": -0.209,
         "articles_analyzed": 25,
         "note": null,
         "sample_headlines": [
+          "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
           "GameStop exits its entire bitcoin position at nearly 20% below purchase price",
           "Beyond bitcoin: How Wall Street’s biggest firms are shaping their crypto plans for 2027",
           "Inside Bitcoin developers' new plan to protect BTC if its signatures are broken",
-          "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break",
-          "Bitcoin and the dollar are scrapping their usual fourth-quarter playbooks"
+          "Live updates: Bitcoin rises from lows as Anthropic bans Claude from working on cryptography break"
         ]
       },
       "indicators": {
-        "rsi": 21.81,
+        "rsi": 22.38,
         "macd": {
-          "macd": -5943.800411738564,
-          "signal": -5376.966750544857,
-          "histogram": -566.8336611937075,
+          "macd": -5905.136067832966,
+          "signal": -5369.233881763737,
+          "histogram": -535.9021860692283,
           "histogram_prev": -747.7223031253288
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -14.076972730980936
+          "diff_pct": -14.03019114856161
         },
         "volume_trend": {
           "label": "بالا",
-          "change_pct": 154.81502190847934
+          "change_pct": 155.12624851987937
         },
         "support": 43042.3858409438,
         "resistance": 73974.39237853957,
         "bollinger": {
-          "upper": 68544.1354991004,
-          "lower": 42306.34046666258,
-          "position": 0.17381905301998232
+          "upper": 68503.43339841996,
+          "lower": 42395.51108416751,
+          "position": 0.18983292415824907
         },
-        "stochastic_rsi": 48.51,
+        "stochastic_rsi": 51.22,
         "obv_trend": "تاییدکننده صعود",
         "ema_cross": "بدون کراس اخیر",
         "trend_strength": 100.0
@@ -491,21 +491,21 @@
           47300.27622161948
         ],
         [
-          1796786900000,
-          46866.96915253332
+          1796790620000,
+          47351.654320778456
         ]
       ]
     },
     {
       "id": "ethereum",
-      "current_price": 1404.9,
-      "change_24h": -2.1315262516967226,
+      "current_price": 1416.86,
+      "change_24h": -1.7511910282042835,
       "decision": "hold",
-      "score": -10.7,
-      "score_percent": 44.6,
+      "score": -9.7,
+      "score_percent": 45.1,
       "reasons": [
         "رژیم بازار «پرنوسان» تشخیص داده شد؛ وزن فاکتورهای باندمحور کاهش و وزن فاکتورهای تاییدی (حجم، هم‌سویی با BTC، اخبار) افزایش یافت.",
-        "RSI در محدوده اشباع فروش قرار دارد (24.1).",
+        "RSI در محدوده اشباع فروش قرار دارد (24.6).",
         "MACD منفی و در جهت تضعیف است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "حجم معاملات بالا است.",
@@ -526,7 +526,7 @@
         "obv_trend": 1.2,
         "ema_cross": 0.0,
         "support_resistance": 0.8,
-        "news_sentiment": -1.172,
+        "news_sentiment": -0.97,
         "btc_alignment": -1.5
       },
       "disclaimer": "این تحلیل صرفاً بر اساس داده‌های بازار و شاخص‌های تکنیکال تولید شده و هیچ تضمینی برای سود یا پیش‌بینی قطعی قیمت نیست. تصمیم نهایی همیشه با شماست.",
@@ -538,46 +538,45 @@
         "label_fa": "بازار پرنوسان (احتیاط بیشتر توصیه می‌شود)",
         "volatility_pct": 4.32,
         "volatility_regime": "high",
-        "trend_diff_pct": -14.21,
+        "trend_diff_pct": -14.17,
         "trend_strength": 100.0,
         "trend_change_detected": false,
-        "recent_momentum_pct": -1.85
+        "recent_momentum_pct": -0.99
       },
       "news_sentiment": {
         "coin": "ethereum",
-        "score": -0.586,
-        "articles_analyzed": 3,
+        "score": -0.485,
+        "articles_analyzed": 2,
         "note": null,
         "sample_headlines": [
-          "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
           "Qivalis begins euro stablecoin rollout on Ethereum with select partners",
           "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt"
         ]
       },
       "indicators": {
-        "rsi": 24.06,
+        "rsi": 24.61,
         "macd": {
-          "macd": -146.53829765598584,
-          "signal": -144.00342194745755,
-          "histogram": -2.53487570852829,
+          "macd": -145.55630497029279,
+          "signal": -143.80702341031895,
+          "histogram": -1.7492815599738378,
           "histogram_prev": -4.1336417183408685
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -14.207881124050289
+          "diff_pct": -14.16711871512252
         },
         "volume_trend": {
           "label": "بالا",
-          "change_pct": 133.548719652501
+          "change_pct": 133.81989652269385
         },
         "support": 1328.5121789044906,
         "resistance": 2055.371808970753,
         "bollinger": {
-          "upper": 1841.5203035179538,
-          "lower": 1337.0811282386749,
-          "position": 0.13416281656288978
+          "upper": 1840.2929622137117,
+          "lower": 1339.5394675167681,
+          "position": 0.15482392398971967
         },
-        "stochastic_rsi": 42.74,
+        "stochastic_rsi": 45.07,
         "obv_trend": "تاییدکننده صعود",
         "ema_cross": "بدون کراس اخیر",
         "trend_strength": 100.0
@@ -984,21 +983,21 @@
           1428.579866180493
         ],
         [
-          1796786900000,
-          1404.7581087788042
+          1796790620000,
+          1417.0680885173142
         ]
       ]
     },
     {
       "id": "binancecoin",
-      "current_price": 440.51,
-      "change_24h": -1.6457380942896247,
+      "current_price": 444.05,
+      "change_24h": -1.0484038819905435,
       "decision": "hold",
       "score": -11.0,
       "score_percent": 44.5,
       "reasons": [
         "رژیم بازار «پرنوسان» تشخیص داده شد؛ وزن فاکتورهای باندمحور کاهش و وزن فاکتورهای تاییدی (حجم، هم‌سویی با BTC، اخبار) افزایش یافت.",
-        "RSI در محدوده اشباع فروش قرار دارد (23.0).",
+        "RSI در محدوده اشباع فروش قرار دارد (23.4).",
         "MACD منفی و در جهت تضعیف است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "حجم معاملات بالا است.",
@@ -1028,12 +1027,12 @@
       "market_regime": {
         "regime": "volatile",
         "label_fa": "بازار پرنوسان (احتیاط بیشتر توصیه می‌شود)",
-        "volatility_pct": 5.48,
+        "volatility_pct": 5.49,
         "volatility_regime": "high",
-        "trend_diff_pct": -12.67,
+        "trend_diff_pct": -12.64,
         "trend_strength": 100.0,
         "trend_change_detected": false,
-        "recent_momentum_pct": -3.86
+        "recent_momentum_pct": -3.08
       },
       "news_sentiment": {
         "coin": "binancecoin",
@@ -1043,29 +1042,29 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 23.05,
+        "rsi": 23.44,
         "macd": {
-          "macd": -49.20877444900498,
-          "signal": -43.72917296468127,
-          "histogram": -5.479601484323709,
+          "macd": -48.926151591604366,
+          "signal": -43.67264839320114,
+          "histogram": -5.253503198403223,
           "histogram_prev": -6.303326920867789
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -12.674367422587842
+          "diff_pct": -12.637702212308541
         },
         "volume_trend": {
           "label": "بالا",
-          "change_pct": 99.54013189526961
+          "change_pct": 99.76580590598928
         },
         "support": 424.7640187419668,
         "resistance": 679.8248264841749,
         "bollinger": {
-          "upper": 623.5403677179071,
-          "lower": 412.92158649141845,
-          "position": 0.1311697625360006
+          "upper": 623.1778497525322,
+          "lower": 413.63839239589225,
+          "position": 0.14533248004828775
         },
-        "stochastic_rsi": 28.39,
+        "stochastic_rsi": 30.23,
         "obv_trend": "واگرایی هشداردهنده (صعود بدون حمایت حجم)",
         "ema_cross": "بدون کراس اخیر",
         "trend_strength": 100.0
@@ -1472,21 +1471,21 @@
           446.4130752093987
         ],
         [
-          1796786910000,
-          440.5484020105188
+          1796790640000,
+          444.09128140150517
         ]
       ]
     },
     {
       "id": "solana",
-      "current_price": 58.92,
-      "change_24h": -0.8298455185343208,
+      "current_price": 59.41,
+      "change_24h": -0.19080512430118274,
       "decision": "hold",
       "score": -9.4,
       "score_percent": 45.3,
       "reasons": [
         "رژیم بازار «پرنوسان» تشخیص داده شد؛ وزن فاکتورهای باندمحور کاهش و وزن فاکتورهای تاییدی (حجم، هم‌سویی با BTC، اخبار) افزایش یافت.",
-        "RSI در محدوده اشباع فروش قرار دارد (29.6).",
+        "RSI در محدوده اشباع فروش قرار دارد (30.2).",
         "MACD منفی و در جهت تضعیف است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "حجم معاملات بالا است.",
@@ -1516,44 +1515,46 @@
       "market_regime": {
         "regime": "volatile",
         "label_fa": "بازار پرنوسان (احتیاط بیشتر توصیه می‌شود)",
-        "volatility_pct": 5.17,
+        "volatility_pct": 5.18,
         "volatility_regime": "high",
-        "trend_diff_pct": -14.25,
+        "trend_diff_pct": -14.21,
         "trend_strength": 100.0,
         "trend_change_detected": false,
-        "recent_momentum_pct": -3.64
+        "recent_momentum_pct": -2.79
       },
       "news_sentiment": {
         "coin": "solana",
         "score": 0.0,
-        "articles_analyzed": 0,
-        "note": "خبری در ۲۴ ساعت اخیر پیدا نشد؛ امتیاز خنثی (۰) در نظر گرفته شد.",
-        "sample_headlines": []
+        "articles_analyzed": 1,
+        "note": null,
+        "sample_headlines": [
+          "Megaport confirms 5 Latitude.sh servers breached amid crypto theft claims"
+        ]
       },
       "indicators": {
-        "rsi": 29.61,
+        "rsi": 30.17,
         "macd": {
-          "macd": -5.971711576322939,
-          "signal": -5.69546808785619,
-          "histogram": -0.27624348846674884,
+          "macd": -5.92994275607731,
+          "signal": -5.687114323807064,
+          "histogram": -0.24282843227024564,
           "histogram_prev": -0.3481831083284863
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -14.251404274297071
+          "diff_pct": -14.210153189253486
         },
         "volume_trend": {
           "label": "بالا",
-          "change_pct": 156.6925498533761
+          "change_pct": 156.24204157480327
         },
         "support": 56.5745236876818,
         "resistance": 83.2723261776519,
         "bollinger": {
-          "upper": 78.61142115232957,
-          "lower": 55.69540214566893,
-          "position": 0.14074172946385552
+          "upper": 78.56053126791004,
+          "lower": 55.79865222975349,
+          "position": 0.16016217527027013
         },
-        "stochastic_rsi": 22.69,
+        "stochastic_rsi": 24.61,
         "obv_trend": "تاییدکننده صعود",
         "ema_cross": "بدون کراس اخیر",
         "trend_strength": 100.0
@@ -1960,21 +1961,21 @@
           59.685730698323255
         ],
         [
-          1796786980000,
-          58.92064229309293
+          1796790700000,
+          59.44424428974341
         ]
       ]
     },
     {
       "id": "dogecoin",
-      "current_price": 0.04780211,
-      "change_24h": -0.8632527455989726,
+      "current_price": 0.04819222,
+      "change_24h": -0.44458747338463533,
       "decision": "hold",
       "score": -18.7,
       "score_percent": 40.6,
       "reasons": [
         "رژیم بازار «پرنوسان» تشخیص داده شد؛ وزن فاکتورهای باندمحور کاهش و وزن فاکتورهای تاییدی (حجم، هم‌سویی با BTC، اخبار) افزایش یافت.",
-        "RSI در محدوده اشباع فروش قرار دارد (34.1).",
+        "RSI در محدوده اشباع فروش قرار دارد (34.7).",
         "MACD منفی و در جهت تضعیف است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "حجم معاملات بالا است.",
@@ -2006,10 +2007,10 @@
         "label_fa": "بازار پرنوسان (احتیاط بیشتر توصیه می‌شود)",
         "volatility_pct": 5.73,
         "volatility_regime": "high",
-        "trend_diff_pct": -13.59,
+        "trend_diff_pct": -13.55,
         "trend_strength": 100.0,
         "trend_change_detected": false,
-        "recent_momentum_pct": -2.51
+        "recent_momentum_pct": -1.61
       },
       "news_sentiment": {
         "coin": "dogecoin",
@@ -2019,29 +2020,29 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 34.07,
+        "rsi": 34.66,
         "macd": {
-          "macd": -0.004532430470650252,
-          "signal": -0.004306459922179949,
-          "histogram": -0.00022597054847030285,
+          "macd": -0.004497135421589388,
+          "signal": -0.004299400912367776,
+          "histogram": -0.00019773450922161168,
           "histogram_prev": -0.00027368584695022444
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -13.588517091269816
+          "diff_pct": -13.545139566914369
         },
         "volume_trend": {
           "label": "بالا",
-          "change_pct": 102.8846720081082
+          "change_pct": 104.02523882619509
         },
         "support": 0.044523105289991906,
         "resistance": 0.06797624824832883,
         "bollinger": {
-          "upper": 0.06290528946707656,
-          "lower": 0.044909385119641355,
-          "position": 0.15977235498756698
+          "upper": 0.06286599548653049,
+          "lower": 0.04499292396526019,
+          "position": 0.18095142846490175
         },
-        "stochastic_rsi": 30.19,
+        "stochastic_rsi": 32.62,
         "obv_trend": "واگرایی هشداردهنده (صعود بدون حمایت حجم)",
         "ema_cross": "بدون کراس اخیر",
         "trend_strength": 100.0
@@ -2448,21 +2449,21 @@
           0.04855179253256856
         ],
         [
-          1796786990000,
-          0.04778463313736207
+          1796790690000,
+          0.048227081788089404
         ]
       ]
     },
     {
       "id": "cardano",
-      "current_price": 0.125967,
-      "change_24h": -1.7195160368146871,
+      "current_price": 0.126833,
+      "change_24h": -1.5472324757330589,
       "decision": "hold",
       "score": 7.2,
       "score_percent": 53.6,
       "reasons": [
         "رژیم بازار «پرنوسان» تشخیص داده شد؛ وزن فاکتورهای باندمحور کاهش و وزن فاکتورهای تاییدی (حجم، هم‌سویی با BTC، اخبار) افزایش یافت.",
-        "RSI در محدوده اشباع فروش قرار دارد (29.8).",
+        "RSI در محدوده اشباع فروش قرار دارد (30.4).",
         "MACD مثبت و در جهت تقویت است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "حجم معاملات بالا است.",
@@ -2495,10 +2496,10 @@
         "label_fa": "بازار پرنوسان (احتیاط بیشتر توصیه می‌شود)",
         "volatility_pct": 4.24,
         "volatility_regime": "high",
-        "trend_diff_pct": -13.78,
+        "trend_diff_pct": -13.74,
         "trend_strength": 100.0,
         "trend_change_detected": false,
-        "recent_momentum_pct": -2.37
+        "recent_momentum_pct": -1.61
       },
       "news_sentiment": {
         "coin": "cardano",
@@ -2508,29 +2509,29 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 29.77,
+        "rsi": 30.38,
         "macd": {
-          "macd": -0.011384727689475793,
-          "signal": -0.011465015556725872,
-          "histogram": 8.028786725007911e-05,
+          "macd": -0.011306146852583465,
+          "signal": -0.011449299389347406,
+          "histogram": 0.00014315253676394114,
           "histogram_prev": 6.952331918826798e-07
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -13.781410026553791
+          "diff_pct": -13.744227337976334
         },
         "volume_trend": {
           "label": "بالا",
-          "change_pct": 82.83861255816407
+          "change_pct": 82.97934658023685
         },
         "support": 0.12130317292893118,
         "resistance": 0.17434936666615042,
         "bollinger": {
-          "upper": 0.15883603193198476,
-          "lower": 0.12038978541616423,
-          "position": 0.14294110649972025
+          "upper": 0.15874170136377197,
+          "lower": 0.12058262267633851,
+          "position": 0.16477805265364537
         },
-        "stochastic_rsi": 13.05,
+        "stochastic_rsi": 16.04,
         "obv_trend": "تاییدکننده صعود",
         "ema_cross": "بدون کراس اخیر",
         "trend_strength": 100.0
@@ -2937,21 +2938,21 @@
           0.12757032831834844
         ],
         [
-          1796786980000,
-          0.12588533443389663
+          1796790720000,
+          0.12687040135351102
         ]
       ]
     },
     {
       "id": "tron",
-      "current_price": 0.268158,
-      "change_24h": 0.9100681592379564,
+      "current_price": 0.268389,
+      "change_24h": 0.9514366388965235,
       "decision": "hold",
       "score": -0.3,
       "score_percent": 49.9,
       "reasons": [
         "رژیم بازار «تغییر روند» تشخیص داده شد؛ وزن فاکتورهای تاخیری روندی به‌شدت کاهش یافت (پرریسک‌ترین حالت).",
-        "RSI در محدوده اشباع فروش قرار دارد (24.5).",
+        "RSI در محدوده اشباع فروش قرار دارد (24.6).",
         "MACD منفی و در جهت تضعیف است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "حجم معاملات بالا است.",
@@ -2979,12 +2980,12 @@
       "market_regime": {
         "regime": "trend_change",
         "label_fa": "تغییر روند (احتمال برگشت اخیر)",
-        "volatility_pct": 2.36,
+        "volatility_pct": 2.37,
         "volatility_regime": "normal",
         "trend_diff_pct": -5.64,
         "trend_strength": 56.4,
         "trend_change_detected": true,
-        "recent_momentum_pct": 1.55
+        "recent_momentum_pct": 1.68
       },
       "news_sentiment": {
         "coin": "tron",
@@ -2994,29 +2995,29 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 24.5,
+        "rsi": 24.62,
         "macd": {
-          "macd": -0.01269630245890041,
-          "signal": -0.010672650827292154,
-          "histogram": -0.0020236516316082566,
+          "macd": -0.012669681980593761,
+          "signal": -0.010667326731630825,
+          "histogram": -0.002002355248962936,
           "histogram_prev": -0.0026537716000305626
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -5.642293769000362
+          "diff_pct": -5.635856031429867
         },
         "volume_trend": {
           "label": "بالا",
-          "change_pct": 40.2216497322312
+          "change_pct": 40.63902059877569
         },
         "support": 0.25490846652557425,
         "resistance": 0.3173803225880753,
         "bollinger": {
-          "upper": 0.32442429803361555,
-          "lower": 0.2534322931836332,
-          "position": 0.2057616725607053
+          "upper": 0.3243999304902749,
+          "lower": 0.2534900313979939,
+          "position": 0.2098917406840671
         },
-        "stochastic_rsi": 46.3,
+        "stochastic_rsi": 46.72,
         "obv_trend": "تاییدکننده صعود",
         "ema_cross": "بدون کراس اخیر",
         "trend_strength": 56.4
@@ -3423,8 +3424,8 @@
           0.26925808626649655
         ],
         [
-          1796786990000,
-          0.26803972684000327
+          1796790720000,
+          0.2683734335502043
         ]
       ]
     }
