@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-18T08:03:26.815233+00:00",
+  "generated_at": "2026-12-18T08:33:27.408145+00:00",
   "had_error": true,
   "coins": [
     {
       "id": "bitcoin",
-      "current_price": 44767,
-      "change_24h": -0.687663396395434,
+      "current_price": 44625,
+      "change_24h": -1.0588322837106292,
       "decision": "hold",
-      "score": -9.6,
-      "score_percent": 45.2,
+      "score": -12.4,
+      "score_percent": 43.8,
       "reasons": [
-        "رژیم بازار «تغییر روند» تشخیص داده شد؛ وزن فاکتورهای تاخیری روندی به‌شدت کاهش یافت (پرریسک‌ترین حالت).",
+        "رژیم بازار «روند نزولی پایدار» تشخیص داده شد؛ وزن فاکتورهای دنباله‌روی روند (MACD، کراس EMA) افزایش یافت.",
         "MACD مثبت و در جهت تقویت است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "استوکاستیک RSI در ناحیه اشباع خرید است.",
@@ -30,7 +30,7 @@
         "obv_trend": -1.2,
         "ema_cross": 0.0,
         "support_resistance": 0.8,
-        "news_sentiment": -0.32,
+        "news_sentiment": -0.39,
         "btc_alignment": 0.0
       },
       "disclaimer": "این تحلیل صرفاً بر اساس داده‌های بازار و شاخص‌های تکنیکال تولید شده و هیچ تضمینی برای سود یا پیش‌بینی قطعی قیمت نیست. تصمیم نهایی همیشه با شماست.",
@@ -38,18 +38,18 @@
       "trend_gate_triggered": false,
       "risk_profile": "balanced",
       "market_regime": {
-        "regime": "trend_change",
-        "label_fa": "تغییر روند (احتمال برگشت اخیر)",
+        "regime": "downtrend",
+        "label_fa": "روند نزولی پایدار",
         "volatility_pct": 3.8,
         "volatility_regime": "normal",
-        "trend_diff_pct": -15.32,
+        "trend_diff_pct": -15.34,
         "trend_strength": 100.0,
-        "trend_change_detected": true,
-        "recent_momentum_pct": 1.16
+        "trend_change_detected": false,
+        "recent_momentum_pct": 0.86
       },
       "news_sentiment": {
         "coin": "bitcoin",
-        "score": -0.16,
+        "score": -0.195,
         "articles_analyzed": 25,
         "note": null,
         "sample_headlines": [
@@ -61,27 +61,27 @@
         ]
       },
       "indicators": {
-        "rsi": 48.39,
+        "rsi": 48.04,
         "macd": {
-          "macd": -4703.357176148158,
-          "signal": -5045.204362468472,
-          "histogram": 341.847186320314,
+          "macd": -4714.154572719897,
+          "signal": -5047.363841782821,
+          "histogram": 333.20926906292334,
           "histogram_prev": 257.03178643663523
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -15.322912224236967
+          "diff_pct": -15.33729433629721
         },
         "volume_trend": {
           "label": "پایین",
-          "change_pct": -39.17178471747744
+          "change_pct": -39.16448267202307
         },
         "support": 43042.3858409438,
         "resistance": 61921.36182012785,
         "bollinger": {
-          "upper": 60655.521360410334,
-          "lower": 37686.07241426803,
-          "position": 0.3082560321911391
+          "upper": 60659.83551652,
+          "lower": 37668.22295031307,
+          "position": 0.30284816078934035
         },
         "stochastic_rsi": 100.0,
         "obv_trend": "تاییدکننده نزول",
@@ -490,15 +490,15 @@
           44773.932433549475
         ],
         [
-          1797580810000,
-          44766.543608022796
+          1797582630000,
+          44631.190529569925
         ]
       ]
     },
     {
       "id": "ethereum",
-      "current_price": 1429.53,
-      "change_24h": 1.803975004953996,
+      "current_price": 1429.27,
+      "change_24h": 1.638645213315872,
       "decision": "hold",
       "score": -18.6,
       "score_percent": 40.7,
@@ -538,7 +538,7 @@
         "trend_diff_pct": -13.59,
         "trend_strength": 100.0,
         "trend_change_detected": true,
-        "recent_momentum_pct": 3.65
+        "recent_momentum_pct": 3.64
       },
       "news_sentiment": {
         "coin": "ethereum",
@@ -554,27 +554,27 @@
         ]
       },
       "indicators": {
-        "rsi": 51.54,
+        "rsi": 51.53,
         "macd": {
-          "macd": -100.80938465468466,
-          "signal": -116.72702168001663,
-          "histogram": 15.91763702533197,
+          "macd": -100.81629407972082,
+          "signal": -116.72840356502387,
+          "histogram": 15.912109485303048,
           "histogram_prev": 13.071936984394
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -13.585839145767627
+          "diff_pct": -13.586146279302264
         },
         "volume_trend": {
           "label": "پایین",
-          "change_pct": -38.24966331809702
+          "change_pct": -38.352142518684055
         },
         "support": 1328.5121789044906,
         "resistance": 1755.589817109344,
         "bollinger": {
-          "upper": 1694.8929903382543,
-          "lower": 1265.7602939663514,
-          "position": 0.3819166901153373
+          "upper": 1694.8929694776446,
+          "lower": 1265.751653369148,
+          "position": 0.3817273212544338
         },
         "stochastic_rsi": 100.0,
         "obv_trend": "واگرایی هشداردهنده (صعود بدون حمایت حجم)",
@@ -983,15 +983,15 @@
           1435.5028068522247
         ],
         [
-          1797580840000,
-          1429.6532329849786
+          1797582630000,
+          1429.5666184068466
         ]
       ]
     },
     {
       "id": "binancecoin",
-      "current_price": 431.58,
-      "change_24h": -0.4709413666084494,
+      "current_price": 431.67,
+      "change_24h": -0.4191625065020931,
       "decision": "hold",
       "score": -13.7,
       "score_percent": 43.1,
@@ -1031,7 +1031,7 @@
         "trend_diff_pct": -13.79,
         "trend_strength": 100.0,
         "trend_change_detected": false,
-        "recent_momentum_pct": 0.3
+        "recent_momentum_pct": 0.34
       },
       "news_sentiment": {
         "coin": "binancecoin",
@@ -1041,27 +1041,27 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 50.88,
+        "rsi": 50.95,
         "macd": {
-          "macd": -38.68954530597938,
-          "signal": -42.15564061782174,
-          "histogram": 3.466095311842359,
+          "macd": -38.677261285182055,
+          "signal": -42.153183813662274,
+          "histogram": 3.4759225284802184,
           "histogram_prev": 2.864958441751071
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -13.790967221013089
+          "diff_pct": -13.789229391296034
         },
         "volume_trend": {
           "label": "پایین",
-          "change_pct": -44.30726393086927
+          "change_pct": -44.35225867923784
         },
         "support": 424.7640187419668,
         "resistance": 579.5882941451589,
         "bollinger": {
-          "upper": 568.696333681858,
-          "lower": 367.88866403971247,
-          "position": 0.31739204581666897
+          "upper": 568.6922162159472,
+          "lower": 367.9081804031228,
+          "position": 0.31809914287470026
         },
         "stochastic_rsi": 100.0,
         "obv_trend": "تاییدکننده نزول",
@@ -1470,15 +1470,15 @@
           435.0141853341825
         ],
         [
-          1797580830000,
-          431.62342112311086
+          1797582640000,
+          431.77741009810535
         ]
       ]
     },
     {
       "id": "ripple",
-      "current_price": 0.75931,
-      "change_24h": 0.5433294735576202,
+      "current_price": 0.758075,
+      "change_24h": 0.22725950951665136,
       "decision": "hold",
       "score": -13.0,
       "score_percent": 43.5,
@@ -1515,10 +1515,10 @@
         "label_fa": "تغییر روند (احتمال برگشت اخیر)",
         "volatility_pct": 2.73,
         "volatility_regime": "normal",
-        "trend_diff_pct": -14.18,
+        "trend_diff_pct": -14.19,
         "trend_strength": 100.0,
         "trend_change_detected": true,
-        "recent_momentum_pct": 2.5
+        "recent_momentum_pct": 2.33
       },
       "news_sentiment": {
         "coin": "ripple",
@@ -1528,27 +1528,27 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 55.79,
+        "rsi": 55.47,
         "macd": {
-          "macd": -0.06013970321986495,
-          "signal": -0.06669491732076177,
-          "histogram": 0.006555214100896822,
+          "macd": -0.060239801590297626,
+          "signal": -0.06671493699484832,
+          "histogram": 0.0064751354045506915,
           "histogram_prev": 0.004998668824190741
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -14.184703682093161
+          "diff_pct": -14.19291220248775
         },
         "volume_trend": {
           "label": "پایین",
-          "change_pct": -38.11918450745315
+          "change_pct": -38.18996472853421
         },
         "support": 0.7328950046816004,
         "resistance": 0.9594627430759706,
         "bollinger": {
-          "upper": 0.9530296804504944,
-          "lower": 0.6564011188207494,
-          "position": 0.3469968688506279
+          "upper": 0.9530488167280269,
+          "lower": 0.6562565020859956,
+          "position": 0.3430647939200731
         },
         "stochastic_rsi": 100.0,
         "obv_trend": "واگرایی هشداردهنده (صعود بدون حمایت حجم)",
@@ -1957,15 +1957,15 @@
           0.761394540923574
         ],
         [
-          1797580840000,
-          0.7593303009179364
+          1797582620000,
+          0.7580754963457256
         ]
       ]
     },
     {
       "id": "dogecoin",
-      "current_price": 0.0459014,
-      "change_24h": 0.8023819675993344,
+      "current_price": 0.04599646,
+      "change_24h": 0.8486151411289427,
       "decision": "hold",
       "score": -11.4,
       "score_percent": 44.3,
@@ -2002,10 +2002,10 @@
         "label_fa": "تغییر روند (احتمال برگشت اخیر)",
         "volatility_pct": 3.68,
         "volatility_regime": "normal",
-        "trend_diff_pct": -14.51,
+        "trend_diff_pct": -14.5,
         "trend_strength": 100.0,
         "trend_change_detected": true,
-        "recent_momentum_pct": 4.04
+        "recent_momentum_pct": 4.1
       },
       "news_sentiment": {
         "coin": "dogecoin",
@@ -2015,27 +2015,27 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 47.03,
+        "rsi": 47.11,
         "macd": {
-          "macd": -0.003924235842767923,
-          "signal": -0.004175754656236229,
-          "histogram": 0.0002515188134683058,
+          "macd": -0.003922174402310782,
+          "signal": -0.004175342368144801,
+          "histogram": 0.000253167965834019,
           "histogram_prev": 0.00012136328603430842
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -14.50618268946232
+          "diff_pct": -14.503416190612462
         },
         "volume_trend": {
           "label": "پایین",
-          "change_pct": -30.113884314566903
+          "change_pct": -30.21843206141884
         },
         "support": 0.04402825937475721,
         "resistance": 0.059267108221178935,
         "bollinger": {
-          "upper": 0.05995232683438842,
-          "lower": 0.03920867075096668,
-          "position": 0.3230174076055931
+          "upper": 0.05995169948474133,
+          "lower": 0.03921188226347255,
+          "position": 0.324168340380363
         },
         "stochastic_rsi": 100.0,
         "obv_trend": "واگرایی هشداردهنده (صعود بدون حمایت حجم)",
@@ -2444,15 +2444,15 @@
           0.045598944750400994
         ],
         [
-          1797580900000,
-          0.04590923276329556
+          1797582710000,
+          0.045935074391883324
         ]
       ]
     },
     {
       "id": "cardano",
-      "current_price": 0.12708,
-      "change_24h": 1.8894027855554627,
+      "current_price": 0.126795,
+      "change_24h": 1.4570068572279624,
       "decision": "hold",
       "score": -6.9,
       "score_percent": 46.5,
@@ -2488,10 +2488,10 @@
         "label_fa": "تغییر روند (احتمال برگشت اخیر)",
         "volatility_pct": 3.02,
         "volatility_regime": "normal",
-        "trend_diff_pct": -13.69,
+        "trend_diff_pct": -13.7,
         "trend_strength": 100.0,
         "trend_change_detected": true,
-        "recent_momentum_pct": 6.25
+        "recent_momentum_pct": 5.92
       },
       "news_sentiment": {
         "coin": "cardano",
@@ -2501,27 +2501,27 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 57.71,
+        "rsi": 57.12,
         "macd": {
-          "macd": -0.008494452599251329,
-          "signal": -0.010024947367924576,
-          "histogram": 0.0015304947686732469,
+          "macd": -0.008526469442461188,
+          "signal": -0.010031350736566549,
+          "histogram": 0.0015048812941053612,
           "histogram_prev": 0.0011194826300802516
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -13.68611916785648
+          "diff_pct": -13.702432521459146
         },
         "volume_trend": {
           "label": "پایین",
-          "change_pct": -25.444955381921197
+          "change_pct": -25.656584699266865
         },
         "support": 0.11767615410983572,
         "resistance": 0.15174590295097296,
         "bollinger": {
-          "upper": 0.1490169652373494,
-          "lower": 0.11022927279451604,
-          "position": 0.43376523816076096
+          "upper": 0.14900891750028006,
+          "lower": 0.11019718513170439,
+          "position": 0.4239822679880626
         },
         "stochastic_rsi": 100.0,
         "obv_trend": "تاییدکننده صعود",
@@ -2930,21 +2930,21 @@
           0.12698197466988548
         ],
         [
-          1797580910000,
-          0.127054025444688
+          1797582730000,
+          0.1266526714458788
         ]
       ]
     },
     {
       "id": "tron",
-      "current_price": 0.280383,
-      "change_24h": 0.4837082807917821,
+      "current_price": 0.280275,
+      "change_24h": 0.3115812187628007,
       "decision": "hold",
       "score": -13.9,
       "score_percent": 43.0,
       "reasons": [
         "رژیم بازار «روند نزولی پایدار» تشخیص داده شد؛ وزن فاکتورهای دنباله‌روی روند (MACD، کراس EMA) افزایش یافت.",
-        "RSI در محدوده اشباع خرید قرار دارد (65.3).",
+        "RSI در محدوده اشباع خرید قرار دارد (65.2).",
         "MACD مثبت و در جهت تقویت است.",
         "روند قیمت نزولی قوی تشخیص داده شده است.",
         "استوکاستیک RSI در ناحیه اشباع خرید است.",
@@ -2975,10 +2975,10 @@
         "label_fa": "روند نزولی پایدار",
         "volatility_pct": 1.13,
         "volatility_regime": "low",
-        "trend_diff_pct": -4.8,
-        "trend_strength": 48.0,
+        "trend_diff_pct": -4.81,
+        "trend_strength": 48.1,
         "trend_change_detected": false,
-        "recent_momentum_pct": 0.53
+        "recent_momentum_pct": 0.46
       },
       "news_sentiment": {
         "coin": "tron",
@@ -2988,32 +2988,32 @@
         "sample_headlines": []
       },
       "indicators": {
-        "rsi": 65.31,
+        "rsi": 65.18,
         "macd": {
-          "macd": -0.005810534048538651,
-          "signal": -0.008343787694584744,
-          "histogram": 0.0025332536460460926,
+          "macd": -0.005824904304539136,
+          "signal": -0.008346661745784842,
+          "histogram": 0.002521757441245706,
           "histogram_prev": 0.002384231503232673
         },
         "trend": {
           "label": "نزولی قوی",
-          "diff_pct": -4.80433584161836
+          "diff_pct": -4.807880575869875
         },
         "volume_trend": {
           "label": "پایین",
-          "change_pct": -17.65748302050071
+          "change_pct": -17.677669774774785
         },
         "support": 0.25490846652557425,
         "resistance": 0.3101257983931008,
         "bollinger": {
-          "upper": 0.29805631631257845,
-          "lower": 0.25453754519246674,
-          "position": 0.5951182733772147
+          "upper": 0.2980402426013929,
+          "lower": 0.2545356047613087,
+          "position": 0.5912154706531941
         },
         "stochastic_rsi": 100.0,
         "obv_trend": "تاییدکننده صعود",
         "ema_cross": "بدون کراس اخیر",
-        "trend_strength": 48.0
+        "trend_strength": 48.1
       },
       "price_history": [
         [
@@ -3417,8 +3417,8 @@
           0.2784165885190168
         ],
         [
-          1797580900000,
-          0.2804363611209658
+          1797582710000,
+          0.28025621969753084
         ]
       ]
     }
