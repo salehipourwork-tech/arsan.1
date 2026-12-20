@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:03:44.615626+00:00",
+  "generated_at": "2026-12-20T09:02:03.978622+00:00",
   "type": "historical_simulation",
   "coins": [
     "bitcoin",
@@ -19,9 +19,9 @@
     "30": {
       "window_days": 30,
       "overall": {
-        "total": 11,
-        "correct": 5,
-        "accuracy_percent": 45.5
+        "total": 10,
+        "correct": 4,
+        "accuracy_percent": 40.0
       },
       "by_decision": {
         "buy": {
@@ -30,9 +30,9 @@
           "accuracy_percent": null
         },
         "sell": {
-          "total": 11,
-          "correct": 5,
-          "accuracy_percent": 45.5
+          "total": 10,
+          "correct": 4,
+          "accuracy_percent": 40.0
         }
       },
       "by_coin": {
@@ -55,10 +55,10 @@
           "hold_or_uncertain_days": 29
         },
         "ripple": {
-          "total": 4,
-          "correct": 1,
-          "accuracy_percent": 25.0,
-          "hold_or_uncertain_days": 26
+          "total": 3,
+          "correct": 0,
+          "accuracy_percent": 0.0,
+          "hold_or_uncertain_days": 27
         },
         "solana": {
           "total": 4,
@@ -71,7 +71,7 @@
         {
           "coin": "solana",
           "date": "2026-12-11",
-          "day_index": 147,
+          "day_index": 140,
           "decision": "sell",
           "entry_price": 57.954418184237866,
           "exit_price": 57.293946304945344,
@@ -80,7 +80,7 @@
         {
           "coin": "binancecoin",
           "date": "2026-12-07",
-          "day_index": 143,
+          "day_index": 136,
           "decision": "sell",
           "entry_price": 458.22312949019204,
           "exit_price": 450.06843971668144,
@@ -89,7 +89,7 @@
         {
           "coin": "solana",
           "date": "2026-12-07",
-          "day_index": 143,
+          "day_index": 136,
           "decision": "sell",
           "entry_price": 61.148896471788454,
           "exit_price": 59.16416843589594,
@@ -98,7 +98,7 @@
         {
           "coin": "ethereum",
           "date": "2026-11-26",
-          "day_index": 132,
+          "day_index": 125,
           "decision": "sell",
           "entry_price": 1690.5178687972486,
           "exit_price": 1687.9229473582186,
@@ -107,7 +107,7 @@
         {
           "coin": "ethereum",
           "date": "2026-11-23",
-          "day_index": 129,
+          "day_index": 122,
           "decision": "sell",
           "entry_price": 1721.6166685470128,
           "exit_price": 1709.3163560355863,
@@ -116,7 +116,7 @@
         {
           "coin": "ripple",
           "date": "2026-11-23",
-          "day_index": 129,
+          "day_index": 122,
           "decision": "sell",
           "entry_price": 0.9277383099759297,
           "exit_price": 0.9397595189774717,
@@ -125,7 +125,7 @@
         {
           "coin": "solana",
           "date": "2026-11-23",
-          "day_index": 129,
+          "day_index": 122,
           "decision": "sell",
           "entry_price": 70.60673387206066,
           "exit_price": 71.99434285082933,
@@ -134,7 +134,7 @@
         {
           "coin": "ripple",
           "date": "2026-11-22",
-          "day_index": 128,
+          "day_index": 121,
           "decision": "sell",
           "entry_price": 0.9309196532178046,
           "exit_price": 0.9277383099759297,
@@ -143,7 +143,7 @@
         {
           "coin": "ripple",
           "date": "2026-11-21",
-          "day_index": 127,
+          "day_index": 120,
           "decision": "sell",
           "entry_price": 0.9092904883713346,
           "exit_price": 0.9309196532178046,
@@ -152,35 +152,26 @@
         {
           "coin": "solana",
           "date": "2026-11-21",
-          "day_index": 127,
+          "day_index": 120,
           "decision": "sell",
           "entry_price": 68.75713504015319,
           "exit_price": 70.20337421112539,
           "correct": false
-        },
-        {
-          "coin": "ripple",
-          "date": "2026-11-20",
-          "day_index": 126,
-          "decision": "sell",
-          "entry_price": 0.9594627430759706,
-          "exit_price": 0.9092904883713346,
-          "correct": true
         }
       ]
     },
     "60": {
       "window_days": 60,
       "overall": {
-        "total": 20,
-        "correct": 11,
-        "accuracy_percent": 55.0
+        "total": 14,
+        "correct": 7,
+        "accuracy_percent": 50.0
       },
       "by_decision": {
         "buy": {
-          "total": 7,
-          "correct": 4,
-          "accuracy_percent": 57.1
+          "total": 1,
+          "correct": 0,
+          "accuracy_percent": 0.0
         },
         "sell": {
           "total": 13,
@@ -190,22 +181,22 @@
       },
       "by_coin": {
         "bitcoin": {
-          "total": 1,
+          "total": 0,
           "correct": 0,
-          "accuracy_percent": 0.0,
-          "hold_or_uncertain_days": 59
+          "accuracy_percent": null,
+          "hold_or_uncertain_days": 60
         },
         "ethereum": {
-          "total": 4,
+          "total": 3,
           "correct": 2,
-          "accuracy_percent": 50.0,
-          "hold_or_uncertain_days": 56
+          "accuracy_percent": 66.7,
+          "hold_or_uncertain_days": 57
         },
         "binancecoin": {
-          "total": 2,
-          "correct": 2,
+          "total": 1,
+          "correct": 1,
           "accuracy_percent": 100.0,
-          "hold_or_uncertain_days": 58
+          "hold_or_uncertain_days": 59
         },
         "ripple": {
           "total": 4,
@@ -214,17 +205,17 @@
           "hold_or_uncertain_days": 56
         },
         "solana": {
-          "total": 9,
-          "correct": 6,
-          "accuracy_percent": 66.7,
-          "hold_or_uncertain_days": 51
+          "total": 6,
+          "correct": 3,
+          "accuracy_percent": 50.0,
+          "hold_or_uncertain_days": 54
         }
       },
       "sample_trades": [
         {
           "coin": "solana",
           "date": "2026-12-11",
-          "day_index": 147,
+          "day_index": 140,
           "decision": "sell",
           "entry_price": 57.954418184237866,
           "exit_price": 57.293946304945344,
@@ -233,7 +224,7 @@
         {
           "coin": "binancecoin",
           "date": "2026-12-07",
-          "day_index": 143,
+          "day_index": 136,
           "decision": "sell",
           "entry_price": 458.22312949019204,
           "exit_price": 450.06843971668144,
@@ -242,7 +233,7 @@
         {
           "coin": "solana",
           "date": "2026-12-07",
-          "day_index": 143,
+          "day_index": 136,
           "decision": "sell",
           "entry_price": 61.148896471788454,
           "exit_price": 59.16416843589594,
@@ -251,7 +242,7 @@
         {
           "coin": "ethereum",
           "date": "2026-11-26",
-          "day_index": 132,
+          "day_index": 125,
           "decision": "sell",
           "entry_price": 1690.5178687972486,
           "exit_price": 1687.9229473582186,
@@ -260,7 +251,7 @@
         {
           "coin": "ethereum",
           "date": "2026-11-23",
-          "day_index": 129,
+          "day_index": 122,
           "decision": "sell",
           "entry_price": 1721.6166685470128,
           "exit_price": 1709.3163560355863,
@@ -269,7 +260,7 @@
         {
           "coin": "ripple",
           "date": "2026-11-23",
-          "day_index": 129,
+          "day_index": 122,
           "decision": "sell",
           "entry_price": 0.9277383099759297,
           "exit_price": 0.9397595189774717,
@@ -278,7 +269,7 @@
         {
           "coin": "solana",
           "date": "2026-11-23",
-          "day_index": 129,
+          "day_index": 122,
           "decision": "sell",
           "entry_price": 70.60673387206066,
           "exit_price": 71.99434285082933,
@@ -287,7 +278,7 @@
         {
           "coin": "ripple",
           "date": "2026-11-22",
-          "day_index": 128,
+          "day_index": 121,
           "decision": "sell",
           "entry_price": 0.9309196532178046,
           "exit_price": 0.9277383099759297,
@@ -296,7 +287,7 @@
         {
           "coin": "ripple",
           "date": "2026-11-21",
-          "day_index": 127,
+          "day_index": 120,
           "decision": "sell",
           "entry_price": 0.9092904883713346,
           "exit_price": 0.9309196532178046,
@@ -305,7 +296,7 @@
         {
           "coin": "solana",
           "date": "2026-11-21",
-          "day_index": 127,
+          "day_index": 120,
           "decision": "sell",
           "entry_price": 68.75713504015319,
           "exit_price": 70.20337421112539,
@@ -314,7 +305,7 @@
         {
           "coin": "ripple",
           "date": "2026-11-20",
-          "day_index": 126,
+          "day_index": 119,
           "decision": "sell",
           "entry_price": 0.9594627430759706,
           "exit_price": 0.9092904883713346,
@@ -323,7 +314,7 @@
         {
           "coin": "ethereum",
           "date": "2026-11-13",
-          "day_index": 119,
+          "day_index": 112,
           "decision": "sell",
           "entry_price": 2017.3504775679344,
           "exit_price": 1932.2839803748452,
@@ -332,7 +323,7 @@
         {
           "coin": "solana",
           "date": "2026-11-13",
-          "day_index": 119,
+          "day_index": 112,
           "decision": "sell",
           "entry_price": 81.63905511698457,
           "exit_price": 78.25655860058717,
@@ -341,64 +332,10 @@
         {
           "coin": "solana",
           "date": "2026-10-22",
-          "day_index": 97,
+          "day_index": 90,
           "decision": "buy",
           "entry_price": 106.93833186470637,
           "exit_price": 103.53975539574773,
-          "correct": false
-        },
-        {
-          "coin": "solana",
-          "date": "2026-10-21",
-          "day_index": 96,
-          "decision": "buy",
-          "entry_price": 106.38592105276177,
-          "exit_price": 106.93833186470637,
-          "correct": true
-        },
-        {
-          "coin": "solana",
-          "date": "2026-10-20",
-          "day_index": 95,
-          "decision": "buy",
-          "entry_price": 104.97739821284904,
-          "exit_price": 106.38592105276177,
-          "correct": true
-        },
-        {
-          "coin": "bitcoin",
-          "date": "2026-10-19",
-          "day_index": 94,
-          "decision": "buy",
-          "entry_price": 82019.58291286718,
-          "exit_price": 81875.26391574314,
-          "correct": false
-        },
-        {
-          "coin": "binancecoin",
-          "date": "2026-10-19",
-          "day_index": 94,
-          "decision": "buy",
-          "entry_price": 722.6806963512428,
-          "exit_price": 731.4386613680894,
-          "correct": true
-        },
-        {
-          "coin": "solana",
-          "date": "2026-10-18",
-          "day_index": 93,
-          "decision": "buy",
-          "entry_price": 103.36156334443989,
-          "exit_price": 103.99956205166374,
-          "correct": true
-        },
-        {
-          "coin": "ethereum",
-          "date": "2026-10-16",
-          "day_index": 91,
-          "decision": "buy",
-          "entry_price": 2439.96187745067,
-          "exit_price": 2420.559805997806,
           "correct": false
         }
       ]
